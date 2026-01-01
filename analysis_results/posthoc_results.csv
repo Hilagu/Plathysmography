@@ -1,0 +1,49 @@
+Parameter,Comparison,Description,Mean_Diff,p_value,Significant,CI_Lower,CI_Upper
+f,IV vs SM,IV Treatment Efficacy,-9.5047,0.8879,No,-37.7276,18.7182
+f,SC vs SM,SC Treatment Efficacy,10.7573,0.8268,No,-17.0597,38.5742
+f,FC vs SM,Vehicle Control,-1.7346,0.9998,No,-29.7089,26.2397
+tvb,IV vs SM,IV Treatment Efficacy,-0.0163,0.8569,No,-0.061,0.0285
+tvb,SC vs SM,SC Treatment Efficacy,-0.0408,0.0857,No,-0.0849,0.0034
+tvb,FC vs SM,Vehicle Control,-0.0183,0.7906,No,-0.0627,0.0261
+mvb,IV vs SM,IV Treatment Efficacy,-10.4556,0.3519,No,-26.0282,5.117
+mvb,SC vs SM,SC Treatment Efficacy,-5.8357,0.8355,No,-21.1843,9.5129
+mvb,FC vs SM,Vehicle Control,-6.5566,0.7717,No,-21.992,8.8789
+penh,IV vs SM,IV Treatment Efficacy,0.3269,0.9433,No,-0.8614,1.5152
+penh,SC vs SM,SC Treatment Efficacy,-0.0644,0.9999,No,-1.2356,1.1068
+penh,FC vs SM,Vehicle Control,-0.1026,0.9993,No,-1.2804,1.0752
+pau,IV vs SM,IV Treatment Efficacy,0.0243,0.9997,No,-0.3225,0.3712
+pau,SC vs SM,SC Treatment Efficacy,0.0336,0.9988,No,-0.3083,0.3755
+pau,FC vs SM,Vehicle Control,-0.0397,0.9978,No,-0.3835,0.3042
+rpef,IV vs SM,IV Treatment Efficacy,-0.0043,0.9659,No,-0.0222,0.0137
+rpef,SC vs SM,SC Treatment Efficacy,0.0085,0.6836,No,-0.0092,0.0262
+rpef,FC vs SM,Vehicle Control,-0.0157,0.111,No,-0.0335,0.0021
+comp,IV vs SM,IV Treatment Efficacy,0.0,,No,0.0,0.0
+comp,SC vs SM,SC Treatment Efficacy,0.0,,No,0.0,0.0
+comp,FC vs SM,Vehicle Control,0.0,,No,0.0,0.0
+pifb,IV vs SM,IV Treatment Efficacy,-0.6164,0.1345,No,-1.3383,0.1055
+pifb,SC vs SM,SC Treatment Efficacy,-0.1051,0.9943,No,-0.8166,0.6064
+pifb,FC vs SM,Vehicle Control,-0.4931,0.325,No,-1.2086,0.2224
+pefb,IV vs SM,IV Treatment Efficacy,-0.3733,0.9171,No,-1.5876,0.841
+pefb,SC vs SM,SC Treatment Efficacy,-0.5227,0.7531,No,-1.7195,0.6741
+pefb,FC vs SM,Vehicle Control,-0.4976,0.7888,No,-1.7013,0.706
+ti,IV vs SM,IV Treatment Efficacy,0.0086,0.6952,No,-0.0097,0.0269
+ti,SC vs SM,SC Treatment Efficacy,-0.0066,0.8528,No,-0.0246,0.0114
+ti,FC vs SM,Vehicle Control,-0.0041,0.9728,No,-0.0222,0.0141
+te,IV vs SM,IV Treatment Efficacy,0.0015,0.9987,No,-0.0132,0.0162
+te,SC vs SM,SC Treatment Efficacy,-0.0052,0.8635,No,-0.0197,0.0093
+te,FC vs SM,Vehicle Control,-0.0009,0.9998,No,-0.0154,0.0137
+ef50,IV vs SM,IV Treatment Efficacy,-0.0185,0.9865,No,-0.1183,0.0813
+ef50,SC vs SM,SC Treatment Efficacy,0.0043,1.0,No,-0.094,0.1026
+ef50,FC vs SM,Vehicle Control,-0.0583,0.4879,No,-0.1572,0.0406
+tr,IV vs SM,IV Treatment Efficacy,0.0004,0.9997,No,-0.0049,0.0056
+tr,SC vs SM,SC Treatment Efficacy,-0.0027,0.601,No,-0.0078,0.0024
+tr,FC vs SM,Vehicle Control,0.0008,0.9944,No,-0.0044,0.0059
+tb,IV vs SM,IV Treatment Efficacy,0.4031,0.8656,No,-0.7281,1.5342
+tb,SC vs SM,SC Treatment Efficacy,0.8289,0.2499,No,-0.286,1.9437
+tb,FC vs SM,Vehicle Control,-0.7266,0.3889,No,-1.8478,0.3946
+tp,IV vs SM,IV Treatment Efficacy,-0.0704,1.0,No,-2.0594,1.9186
+tp,SC vs SM,SC Treatment Efficacy,1.108,0.5311,No,-0.8524,3.0684
+tp,FC vs SM,Vehicle Control,-0.0565,1.0,No,-2.028,1.915
+rinx,IV vs SM,IV Treatment Efficacy,-0.8186,0.9921,No,-5.9076,4.2704
+rinx,SC vs SM,SC Treatment Efficacy,1.1405,0.9713,No,-3.8753,6.1564
+rinx,FC vs SM,Vehicle Control,-3.7303,0.255,No,-8.7745,1.3139
